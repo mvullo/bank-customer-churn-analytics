@@ -1,4 +1,4 @@
-markdown
+
 # Bank Customer Churn & Capital at Risk Analytics (SQL Server & Power BI)
 
 ![Dashboard Preview](dashboard_preview.png)
